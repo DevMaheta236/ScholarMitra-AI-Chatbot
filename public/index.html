@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="ScholarMitra AI helps students explore government scholarship schemes."
+  />
+  <title>ScholarMitra AI — Scholarship Guidance</title>
+  <link rel="stylesheet" href="/style.css" />
+  <script src="/script.js" defer></script>
+</head>
+<body>
+  <main class="layout">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="ScholarMitra AI home">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span>ScholarMitra <strong>AI</strong></span>
+      </a>
+      <span class="status"><span class="status-dot"></span> Scholarship assistant</span>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow">A clearer path to opportunity</div>
+      <h1>Your next opportunity<br /><span>starts with a question.</span></h1>
+      <p class="tagline">Your Smart Guide to Government Scholarships.</p>
+    </section>
+
+    <section class="chat-card" aria-label="Scholarship chat">
+      <div class="chat-heading">
+        <div class="assistant-avatar" aria-hidden="true">✦</div>
+        <div>
+          <h2>Ask ScholarMitra</h2>
+          <p>Share a little about what you’re studying.</p>
+        </div>
+      </div>
+
+      <div id="messages" class="messages" aria-live="polite">
+        <div class="message assistant-message">
+          <div class="bubble">
+            Namaste! I can help you explore scholarship options and understand
+            application steps. What state are you from, and what course or study
+            level are you pursuing?
+          </div>
+        </div>
+      </div>
+
+      <div class="suggestions" aria-label="Example questions">
+        <button type="button" class="suggestion">Scholarships for undergraduate students</button>
+        <button type="button" class="suggestion">What documents are usually needed?</button>
+        <button type="button" class="suggestion">Help me understand eligibility</button>
+      </div>
+
+      <form id="chat-form" class="composer">
+        <label class="sr-only" for="message-input">Your question</label>
+        <textarea
+          id="message-input"
+          rows="1"
+          maxlength="3000"
+          placeholder="Ask about scholarships, eligibility, or applications…"
+          required
+        ></textarea>
+        <button id="send-button" class="send-button" type="submit" aria-label="Send message">
+          <span aria-hidden="true">↑</span>
+        </button>
+      </form>
+
+      <p class="privacy-note">
+        Don’t share Aadhaar, bank details, passwords, or OTPs. Always verify
+        current rules on official portals.
+      </p>
+    </section>
+
+    <footer>Made to help students take their next step.</footer>
+  </main>
+</body>
+</html>
