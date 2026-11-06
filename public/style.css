@@ -169,25 +169,6 @@ h1 span { color: var(--green); }
 
 .typing { color: #748079; font-style: italic; }
 
-.suggestions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  padding: 0 24px 17px;
-}
-
-.suggestion {
-  padding: 8px 11px;
-  border: 1px solid #dfe8df;
-  border-radius: 999px;
-  color: #496256;
-  background: white;
-  cursor: pointer;
-  font-size: 11px;
-}
-
-.suggestion:hover { border-color: #8bb29a; background: #f5faf5; }
-
 .composer {
   display: flex;
   align-items: flex-end;
