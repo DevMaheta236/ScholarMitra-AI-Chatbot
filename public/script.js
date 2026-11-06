@@ -2,7 +2,6 @@ const form = document.querySelector("#chat-form");
 const input = document.querySelector("#message-input");
 const messagesElement = document.querySelector("#messages");
 const sendButton = document.querySelector("#send-button");
-const suggestions = document.querySelectorAll(".suggestion");
 
 const conversation = [];
 
@@ -72,8 +71,4 @@ input.addEventListener("keydown", (event) => {
     event.preventDefault();
     form.requestSubmit();
   }
-});
-
-suggestions.forEach((button) => {
-  button.addEventListener("click", () => sendMessage(button.textContent));
 });
